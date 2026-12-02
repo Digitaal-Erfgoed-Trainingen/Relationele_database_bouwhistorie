@@ -54,7 +54,7 @@ lang: 'nl'
 # Example -------------
 #
 # episodes:
-# - introduction.md
+# - 01-intro.md
 # - first-steps.md
 #
 # learners:
@@ -84,4 +84,4 @@ profiles:
 # This space below is where custom yaml items (e.g. pinning
 # sandpaper and varnish versions) should live
 
-sandpaper: carpentries/sandpaper@main
+# sandpaper: carpentries/sandpaper@main
