@@ -77,3 +77,11 @@ Je mag hiervoor de stijl van bovenstaand diagram gebruiken, maar voel je vrij om
 
 Bespreek je diagram met een mede-cursist die ook al klaar is met deze oefening, of met de docent.
 ::::
+
+:::
+
+::::::::::::::::::::::::::::::::::::: keypoints 
+
+- Er zijn meerdere manieren om je data vorm te geven. Een duidelijk model is curicaal!
+
+::::::::::::::::::::::::::::::::::::::::::::::::
