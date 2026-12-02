@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/01-intro.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/02-relationeel-model.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/03-db-naar-interface.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/04-eigen-database.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/05-volgende-stappen.html</loc>
+  </url>
+  <url>
     <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/404.html</loc>
   </url>
   <url>
@@ -20,6 +35,21 @@
   </url>
   <url>
     <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/index.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/01-intro.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/02-relationeel-model.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/03-db-naar-interface.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/04-eigen-database.html</loc>
+  </url>
+  <url>
+    <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/05-volgende-stappen.html</loc>
   </url>
   <url>
     <loc>https://Digitaal-Erfgoed-Trainingen.github.io/Relationele_database_bouwhistorie/instructor/404.html</loc>
