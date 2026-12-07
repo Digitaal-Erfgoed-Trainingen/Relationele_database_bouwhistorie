@@ -9,7 +9,6 @@ exercises: 2 # exercise time in minutes
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
 ::::::::::::::::::::::::::::::::::::: objectives
-
 - Het kunnen beschrijven van benodigde basiskennis over het gebruik van databases.
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
