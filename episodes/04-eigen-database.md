@@ -23,7 +23,7 @@ Nu is het zaak dit toe te passen op je eigen dataset.
 ## Geen eigen dataset?
 
 Als je geen eigen dataset hebt om te gebruiken kun je gebruik maken van de dataset van alle archeologische vondsten die zijn gedaan bij de bouw van metro station `Rokin` voor de Amsterdamse Noord Zuid lijn.
-Je kan deze dataset [hier downloaden](https://belowthesurface.amsterdam/nl/pagina/publicaties-en-datasets). Wanneer je deze data in een excel wilt inladen zal je dat via gegevens -> van tekst -> komms gescheiden en UTF-8 als encoding. Omdat dit behoorlijk lastis kan zijn hebben we ook een xlsx versie [hier](data\Below_the_surface_dataset.xlsx) neergezet. In dit project is een relationele database platgeslagen tot een enkelvoudige tabel. Het is echter efficienter om het te publiceren als een relationele datanase. Aan jou de taak om hier een relationale database voor te ontwerpen. 
+Je kan deze dataset [hier downloaden](https://belowthesurface.amsterdam/nl/pagina/publicaties-en-datasets). Wanneer je deze data in een excel wilt inladen zal je dat via gegevens -> van tekst -> komms gescheiden en UTF-8 als encoding. Omdat dit behoorlijk lastis kan zijn hebben we [hier](https://github.com/Digitaal-Erfgoed-Trainingen/Relationele_database_bouwhistorie/raw/refs/heads/main/data/Below_the_surface_dataset.xlsx) ook een xlsx versie. In dit project is een relationele database platgeslagen tot een enkelvoudige tabel. Het is echter efficienter om het te publiceren als een relationele datanase. Aan jou de taak om hier een relationale database voor te ontwerpen. 
 :::
 
 
