@@ -8,8 +8,8 @@ title: Installatie en voorbereiding
 
 **Download** de volgende 2 datasets en zet ze op een handige plek:
 
-- [historisch-glas-in-gebouwen_plat.xlsx](https://github.com/Digitaal-Erfgoed-Trainingen/Dataorganisatie_spreadsheets_bouwhistorie/raw/refs/heads/main/data/historisch-glas-in-gebouwen_plat.xlsx)
-- [historisch-glas-in-gebouwen_relationeel.xlsx](https://github.com/Digitaal-Erfgoed-Trainingen/Dataorganisatie_spreadsheets_bouwhistorie/raw/refs/heads/main/data/historisch-glas-in-gebouwen_relationeel.xlsx)
+- [historisch-glas-in-gebouwen_plat.xlsx](https://github.com/Digitaal-Erfgoed-Trainingen/Relationele_database_bouwhistorie/raw/refs/heads/main/data/historisch-glas-in-gebouwen_plat.xlsx)
+- [historisch-glas-in-gebouwen_relationeel.xlsx](https://github.com/Digitaal-Erfgoed-Trainingen/Relationele_database_bouwhistorie/raw/refs/heads/main/data/historisch-glas-in-gebouwen_relationeel.xlsx)
 
 #### Over de data
 
